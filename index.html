@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="az">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#612b91">
+    <meta name="description" content="Vətən müharibəsi dövründə döyüşçülərimizə mənəvi güc verən musiqilərdən ibarət xüsusi playlist.">
+    <title>Vətən, Döyüş, Zəfər! — zəfər.music</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap&subset=latin,latin-ext" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="tracks.js" defer></script>
+    <script src="player.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <section class="experience" id="top" aria-labelledby="heading">
+        <div class="intro">
+          <div class="eyebrow"><span></span> BİR MİLLƏTİN SƏSİ</div>
+          <h1 id="heading">VƏTƏN,<br>DÖYÜŞ,<br>ZƏFƏR<span>!</span></h1>
+          <div class="intro-rule"></div>
+          <p>Vətən müharibəsi dövründə döyüşçülərimizin dinlədiyi, onlara mənəvi güc və döyüş əzmi verən musiqilərdən ibarət xüsusi playlist hazırladıq. zəfər.music səhifəsində bu musiqiləri bir toxunuşla dinləyə bilərsiniz.</p>
+        </div>
+
+        <section class="playlist" aria-labelledby="playlist-heading">
+          <div class="playlist-heading">
+            <div>
+              <span class="section-label">BİRLİKDƏ DİNLƏYƏK</span>
+              <h2 id="playlist-heading">Zəfərin səsi<span>.</span></h2>
+            </div>
+          </div>
+          <p class="playlist-description">Hər mahnıda bir xatirə, hər səsdə bir zəfər.</p>
+          <div class="track-list" id="track-list" tabindex="0" aria-label="Mahnı siyahısı. Mahnıları dəyişmək üçün sürüşdürün."></div>
+          <p class="visually-hidden" id="player-status" role="status" aria-live="polite"></p>
+        </section>
+      </section>
+
+      <footer class="footer">
+        <div class="footer-brand">
+          <img class="azercell-logo" src="./azercelllogo.webp" alt="Azercell">
+          <p>Layihə kommersiya məqsədi daşımır.</p>
+        </div>
+        <img class="xaribulbul" src="./xaribulbul2.png" alt="" aria-hidden="true">
+      </footer>
+    </main>
+  </body>
+</html>
