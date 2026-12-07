@@ -169,7 +169,8 @@ h2 { font-family: var(--font-body); font-size: clamp(29px, 2.7vw, 38px); letter-
 }
 
 .footer { min-height: clamp(245px, 20vw, 290px); margin-bottom: clamp(70px, calc(146px - 5.3vw), 92px); display: flex; align-items: end; justify-content: space-between; gap: 30px; }
-.footer-brand { position: relative; z-index: 1; width: 308.56px; margin-bottom: 14px; text-align: center; transform: translateY(-25px); }
+/* Offset the transparent padding in the original logo image. */
+.footer-brand { position: relative; left: -72.6px; z-index: 1; width: 308.56px; margin-bottom: 14px; text-align: center; transform: translateY(-25px); }
 .azercell-logo { display: block; width: 308.56px; height: auto; margin: 0; object-fit: contain; transition: filter .25s ease; }
 .footer-brand p { width: 100%; margin: 8px 0 0; font-size: 10px; line-height: 1.5; color: rgba(255,255,255,.56); }
 .xaribulbul { --xari-opacity: .48; position: absolute; z-index: 0; display: block; width: clamp(240px, 22vw, 330px); height: auto; right: 0; bottom: -3px; object-fit: contain; opacity: var(--xari-opacity); filter: grayscale(0) brightness(1) contrast(1); pointer-events: auto; transition: filter 700ms ease; }
